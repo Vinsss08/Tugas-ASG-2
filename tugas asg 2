@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main()
+{
+	printf("            Nama              : Kevin Jonatan Lim \n");
+	printf("Programming language Favorite : C++");
+	
+	return 0;
+} 
